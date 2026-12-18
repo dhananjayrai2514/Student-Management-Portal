@@ -1,0 +1,261 @@
+
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Common body styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fa;
+    color: #263445;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+/* Main page heading */
+h2 {
+    color: #172b4d;
+    margin-bottom: 10px;
+}
+
+/* Section headings */
+h3 {
+    color: #243b5a;
+    margin-bottom: 20px;
+}
+
+/* Form container */
+form {
+    background-color: #ffffff;
+    max-width: 500px;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #d5dce5;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Input focus effect */
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+}
+
+/* Common button styling */
+input[type="submit"] {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Button hover effect */
+input[type="submit"]:hover {
+    background-color: #2563eb;
+}
+
+/* Common link styling */
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Link hover effect */
+a:hover {
+    text-decoration: underline;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Table cells */
+th, td {
+    padding: 13px;
+    border-bottom: 1px solid #e5eaf0;
+    text-align: left;
+}
+
+/* Table heading */
+th {
+    background-color: #1e3a5f;
+    color: white;
+}
+
+/* Table row hover effect */
+tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* Horizontal divider */
+hr {
+    border: none;
+    border-top: 1px solid #dce2ea;
+    margin: 20px 0;
+}
+
+/* Responsive layout for small screens */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    form {
+        max-width: 100%;
+        padding: 18px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+/* Main dashboard container */
+.dashboard-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Student profile information card */
+.profile-card {
+    background-color: #f8fafc;
+    padding: 25px;
+    margin: 20px 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Profile information spacing */
+.profile-card p {
+    margin: 12px 0;
+}
+
+/* Dashboard navigation links */
+.dashboard-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Dashboard navigation link styling */
+.dashboard-links a {
+    display: inline-block;
+    background-color: #1e3a5f;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 6px;
+}
+
+/* Dashboard link hover effect */
+.dashboard-links a:hover {
+    background-color: #2563eb;
+    text-decoration: none;
+}
+
+/* Admin dashboard menu layout */
+.admin-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+/* Admin menu links */
+.admin-menu a {
+    display: block;
+    background-color: #1e3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+/* Admin menu hover effect */
+.admin-menu a:hover {
+    background-color: #2563eb;
+    text-decoration: none;
+}
+
+/* Logout link styling */
+.logout-link {
+    display: inline-block;
+    background-color: #dc3545;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+/* Logout hover effect */
+.logout-link:hover {
+    background-color: #b02a37;
+    text-decoration: none;
+}
+
+/* Responsive table container */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+/* Responsive admin menu */
+@media (max-width: 600px) {
+
+    .admin-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-container {
+        padding: 18px;
+        margin: 10px auto;
+    }
+}
+
+/* Success message displayed after admin operations */
+.success-message {
+    background-color: #d1fae5;
+    color: #065f46;
+    padding: 12px 18px;
+    margin: 15px 0;
+    border: 1px solid #a7f3d0;
+    border-radius: 6px;
+    font-weight: bold;
+}
